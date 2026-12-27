@@ -2,7 +2,7 @@
 
 # Adrian Lei Benedicto
 
-**BS Information Systems Student (Business Analytics) · Full-Stack Developer · Project Manager**
+**BS Information Systems Student (Business Analytics) · Full-Stack Developer · Project Manager · Business Analyst · Data Analyst**
 
 University of Santo Tomas — College of Information and Computing Sciences · Caloocan City, Philippines
 

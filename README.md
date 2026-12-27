@@ -90,7 +90,7 @@ Capstone 2 four-layer analytics Decision Support System (Descriptive, Diagnostic
 Multi-tenant HR Information System across web, mobile, and super-admin portals built by a 16-member agile team with isolated schemas per company, 10 user roles, and ~300 API endpoints. Owned Recruitment, Job Posting Creation, SFIA candidate skills matching, Compensation & Benefits (Philippine statutory payroll, 13th-month pay, PDF payslips), Performance Management, System Administration, and CI/CD QA.
 
 - **Stack:** `Next.js` · `NestJS` · `React Native (Expo)` · `TypeScript` · `Supabase` · `JWT` · `SonarQube`
-- **Repository:** [dreiiiiim/blues-clues-hris-backend-frontend-mobile](https://github.com/dreiiiiim/blues-clues-hris-backend-frontend-mobile)
+- **Repository:** [adscotton/blues-clues-hris](https://github.com/adscotton/blues-clues-hris) *(Sprint 7 portfolio copy · [Upstream Team Repo](https://github.com/dreiiiiim/blues-clues-hris-backend-frontend-mobile))*
 
 ---
 
@@ -100,7 +100,7 @@ Multi-tenant HR Information System across web, mobile, and super-admin portals b
 Multi-role dental clinic web platform (Admin, Associate Dentist, Receptionist) centralizing patient records, medical histories, document uploads, and treatment logs. Designed core ERD, UML, and Use-Case diagrams, built initial frontend modules, resolved backend/database bugs, and conducted system QA testing.
 
 - **Stack:** `React (Vite)` · `Node.js` · `Express` · `PostgreSQL (Supabase)` · `Vercel`
-- **Repository:** [JustynIglesias/TRYLANGVERCEL](https://github.com/JustynIglesias/TRYLANGVERCEL)
+- **Repository:** [adscotton/smiles-dental-hub](https://github.com/adscotton/smiles-dental-hub) *(Portfolio copy · [Upstream Team Repo](https://github.com/JustynIglesias/TRYLANGVERCEL))*
 
 ---
 

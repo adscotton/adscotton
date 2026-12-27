@@ -16,7 +16,7 @@ University of Santo Tomas — College of Information and Computing Sciences · C
 
 I am a 4th-year Information Systems student and Dean's Lister at the University of Santo Tomas who bridges **data analytics**, **full-stack engineering**, and **project delivery**. I focus on turning complex operational data into clear, decision-ready systems—and leading cross-functional teams from database architecture to production deployment.
 
-Currently seeking an internship in **Data Analytics** or **Software Engineering**.
+Currently seeking an internship in **Data Analytics** or **Business Analytics**.
 
 <table>
   <tr>
